@@ -4,7 +4,7 @@ Custom content 1
 ### h3
 Custom content 2
 
-** code snippet **
+**code snippet**
 ```golang
 import (
 "fmt"
